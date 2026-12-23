@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.local
+.git_backup/
+.git_backup_2/
+smart-study-planner/
+dist/
